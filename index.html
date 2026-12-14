@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panorama Ecopark Family Resort – Villa, Cabin &amp; Tenda Glamping di Pangalengan, Bandung</title>
+  <meta name="description" content="Penginapan dan camping ground di tepi danau Pangalengan, Bandung. 14 unit villa dengan kapasitas 96–121 tamu, plus tenda glamping. Booking lewat admin WhatsApp.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Panorama Ecopark Family Resort">
+  <meta property="og:description" content="Villa, cabin, dan tenda glamping di tepi danau Pangalengan, Bandung. Booking via WhatsApp.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sprite ikon dekorasi (outline, dipakai ulang lewat <use>) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-camera" viewBox="0 0 100 80">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="4" y="20" width="92" height="56" rx="10"/>
+          <path d="M30 20 L37 8 H63 L70 20"/>
+          <circle cx="50" cy="48" r="20"/>
+          <circle cx="50" cy="48" r="11"/>
+          <path d="M43 42 A9 9 0 0 1 52 39"/>
+          <rect x="76" y="27" width="12" height="7" rx="2"/>
+        </g>
+      </symbol>
+      <symbol id="i-fire" viewBox="0 0 100 100">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M50 6 C56 24 74 36 74 56 C74 70 64 80 50 80 C36 80 26 70 26 56 C26 44 34 38 38 26 C42 34 46 30 50 6 Z"/>
+          <path d="M50 40 C54 50 62 54 62 64 C62 72 56 76 50 76 C44 76 38 72 38 64 C38 56 46 52 50 40 Z"/>
+          <path d="M12 90 L88 74"/>
+          <path d="M12 74 L88 90"/>
+          <circle cx="20" cy="30" r="2"/>
+          <circle cx="82" cy="22" r="2"/>
+        </g>
+      </symbol>
+      <symbol id="i-plane" viewBox="0 0 100 100">
+        <path d="M96 6 L6 42 L38 55 L48 94 L62 66 L84 82 Z" fill="currentColor"/>
+        <path d="M38 55 L96 6" stroke="#FFDAB9" stroke-width="3" stroke-linecap="round" fill="none"/>
+      </symbol>
+      <symbol id="i-tent" viewBox="0 0 100 80">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M50 6 L96 74 H4 Z"/>
+          <path d="M50 30 L34 74"/>
+          <path d="M50 30 L66 74"/>
+          <path d="M50 6 V0"/>
+          <path d="M0 74 H100"/>
+        </g>
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 60 80">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M30 4 C16 4 6 15 6 28 C6 46 30 76 30 76 C30 76 54 46 54 28 C54 15 44 4 30 4 Z"/>
+          <circle cx="30" cy="28" r="9"/>
+        </g>
+      </symbol>
+      <symbol id="i-compass" viewBox="0 0 100 100">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="50" cy="50" r="44"/>
+          <circle cx="50" cy="50" r="36" stroke-width="1.5"/>
+          <path d="M50 18 L60 50 L50 82 L40 50 Z"/>
+          <path d="M50 18 L60 50 L40 50 Z" fill="currentColor"/>
+          <path d="M50 4 V12 M50 88 V96 M4 50 H12 M88 50 H96"/>
+        </g>
+      </symbol>
+      <symbol id="i-mountain" viewBox="0 0 120 70">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 66 L40 14 L62 44 L78 26 L116 66 Z"/>
+          <path d="M30 30 L40 26 L48 32"/>
+          <path d="M0 66 H120"/>
+        </g>
+      </symbol>
+      <symbol id="i-tree" viewBox="0 0 60 90">
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M30 4 L48 32 H38 L54 58 H36 V86 H24 V58 H6 L22 32 H12 Z"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container">
+      <ul>
+        <li><a href="https://wa.me/6282129447040" target="_blank" rel="noopener"><i class="fa-solid fa-hand-pointer"></i> Booking Now</a></li>
+        <li><i class="fa-solid fa-location-dot"></i> Pangalengan - Bandung</li>
+        <li><i class="fa-regular fa-clock"></i> Admin 08.00 - 21.00</li>
+      </ul>
+      <div class="follow">
+        Follow Social Media:
+        <a href="https://tiktok.com/@panorama.ecopark" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://wa.me/6282129447040" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="mailto:panoramaecoparkpangalengan@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <a href="#home" class="logo">
+        <i class="fa-solid fa-house-chimney-window"></i>
+        <span>PANORAMA<br><b>ECOPARK</b></span>
+      </a>
+      <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">
+        <span class="bars"></span>
+      </button>
+      <nav class="main-nav">
+        <a href="#home" class="active">Home</a>
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#villa">Villa</a>
+        <a href="#tenda">Tenda</a>
+        <a href="#fasilitas">Fasilitas</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+        <a href="https://wa.me/6282129447040" target="_blank" rel="noopener" class="btn-booking"><i class="fa-brands fa-whatsapp"></i> Booking Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home" style="padding:0">
+    <!-- dekorasi latar -->
+    <svg class="deco flightpath" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 170 C120 30 260 230 420 90 S560 10 600 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="8 10" stroke-linecap="round"/>
+    </svg>
+    <svg class="deco d-hero-plane" aria-hidden="true"><use href="#i-plane"/></svg>
+    <svg class="deco d-hero-camera" aria-hidden="true"><use href="#i-camera"/></svg>
+    <svg class="deco d-hero-pin hide-sm" aria-hidden="true"><use href="#i-pin"/></svg>
+    <svg class="deco d-hero-tent hide-sm" aria-hidden="true"><use href="#i-tent"/></svg>
+    <svg class="deco d-hero-fire light hide-sm" aria-hidden="true"><use href="#i-fire"/></svg>
+    <div class="container">
+      <div>
+        <div class="eyebrow">Selamat datang di</div>
+        <h1>Panorama<br>Ecopark</h1>
+        <a href="https://wa.me/6282129447040" target="_blank" rel="noopener" class="btn-cta">Hubungi Sekarang</a>
+        <p>
+          Family resort dan camping ground di tepi danau, Pangalengan, Bandung. Pilih villa, cabin,
+          atau tenda glamping, lalu booking langsung lewat admin WhatsApp kami.
+        </p>
+        <ul>
+          <li>14 unit penginapan, kapasitas 96–121 tamu</li>
+          <li>Tenda glamping garden view &amp; lake view</li>
+          <li>Camping ground muat hingga 150 tenda (±600 pax)</li>
+        </ul>
+      </div>
+      <div class="collage">
+        <div class="polaroid p1"><img src="img/hero-tenda.jpg" alt="Tenda glamping di tepi danau"></div>
+        <div class="polaroid p2"><img src="img/hero-kubah.jpg" alt="Kamar kubah dengan pintu kaca menghadap danau"></div>
+        <div class="polaroid p3"><img src="img/hero-menara.jpg" alt="Menara pandang di tepi danau"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang -->
+  <section class="about" id="tentang">
+    <span class="ring r-about" aria-hidden="true"></span>
+    <svg class="deco d-about-compass" aria-hidden="true"><use href="#i-compass"/></svg>
+    <svg class="deco d-about-mountain hide-sm" aria-hidden="true"><use href="#i-mountain"/></svg>
+    <svg class="deco d-about-camera hide-sm" aria-hidden="true"><use href="#i-camera"/></svg>
+    <div class="container">
+      <img class="about-img" src="img/about.jpg" alt="Panorama Ecopark dilihat dari atas, villa dan perahu di tepi danau">
+      <div>
+        <h2>Sekilas Tentang Panorama Ecopark</h2>
+        <p>Panorama Ecopark Family Resort adalah penginapan dan camping ground di tepi danau, Desa Pulosari, Kecamatan Pangalengan, Kabupaten Bandung. Dikelola PT Panorama Haruman Sentosa, tempat ini cocok untuk liburan keluarga, gathering, hingga acara rombongan.</p>
+        <p>Tersedia 14 unit penginapan dengan total kapasitas 96–121 tamu: dari Joglo dan Cabin untuk pasangan atau keluarga kecil, sampai Aula Barak dan Group House untuk rombongan. Setiap tipe villa bisa ditambah extra bed untuk 1–2 orang.</p>
+        <p>Butuh lebih banyak ruang? Area camping kami pernah terisi hingga 150 tenda atau sekitar 600 tamu. Admin resmi kami siap membantu reservasi dan pertanyaan pukul 08.00–21.00.</p>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>14</b><span>Unit penginapan</span></div>
+      <div class="stat"><b>96–121</b><span>Kapasitas tamu villa</span></div>
+      <div class="stat"><b>+1–2</b><span>Extra bed di tiap tipe villa</span></div>
+      <div class="stat"><b>600</b><span>Pax area camping (hingga 150 tenda)</span></div>
+    </div>
+  </section>
+
+  <!-- Tipe villa -->
+  <section class="rooms" id="villa">
+    <svg class="wave wave-top" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+      <path class="w-back" d="M0 80 L0 30 C260 -10 520 10 760 40 C1000 70 1220 60 1440 10 L1440 80 Z"/>
+      <path class="w-front" d="M0 80 L0 48 C240 10 480 14 720 44 C960 74 1200 74 1440 30 L1440 80 Z"/>
+    </svg>
+    <svg class="deco d-rooms-tent" aria-hidden="true"><use href="#i-tent"/></svg>
+    <svg class="deco d-rooms-pin hide-sm" aria-hidden="true"><use href="#i-pin"/></svg>
+    <svg class="deco d-rooms-tree hide-sm" aria-hidden="true"><use href="#i-tree"/></svg>
+    <svg class="wave wave-bottom" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+      <path class="w-back" d="M0 80 L0 30 C260 -10 520 10 760 40 C1000 70 1220 60 1440 10 L1440 80 Z"/>
+      <path class="w-front" d="M0 80 L0 48 C240 10 480 14 720 44 C960 74 1200 74 1440 30 L1440 80 Z"/>
+    </svg>
+    <div class="container">
+      <div class="section-head">
+        <small>Pilihan Menginap</small>
+        <h2>Tipe Villa</h2>
+        <p>14 unit dengan total kapasitas 96–121 tamu. Setiap tipe villa bisa ditambah extra bed untuk 1–2 orang. Harga weekday dan weekend tertera di bawah; harga dapat berubah sewaktu-waktu, jadi konfirmasi dulu ke admin.</p>
+      </div>
+      <div class="room-grid">
+        <article class="room-card">
+          <img src="img/joglo.jpg" alt="Interior Joglo Panorama Ecopark" loading="lazy">
+          <div class="room-body">
+            <h3>Joglo</h3>
+            <div class="meta"><span><i class="fa-solid fa-door-open"></i> 2 unit</span><span><i class="fa-solid fa-user-group"></i> 2–3 orang</span></div>
+            <div class="price-row"><div><span>Weekday</span><b>Rp 650.000</b></div><div><span>Weekend</span><b>Rp 750.000</b></div></div>
+            <a href="https://wa.me/6282129447040?text=Halo%20admin%20Panorama%20Ecopark%2C%20saya%20ingin%20tanya/booking%20Joglo." target="_blank" rel="noopener" class="btn-booking">Booking via WhatsApp</a>
+          </div>
+        </article>
+        <article class="room-card">
+          <img src="img/cabin.jpg" alt="Cabin Panorama Ecopark" loading="lazy">
+          <div class="room-body">
+            <h3>Cabin</h3>
+            <div class="meta"><span><i class="fa-solid fa-door-open"></i> 1 unit</span><span><i class="fa-solid fa-user-group"></i> 2–3 orang</span></div>
+            <div class="price-row"><div><span>Weekday</span><b>Rp 700.000</b></div><div><span>Weekend</span><b>Rp 850.000</b></div></div>
+            <a href="https://wa.me/6282129447040?text=Halo%20admin%20Panorama%20Ecopark%2C%20saya%20ingin%20tanya/booking%20Cabin." target="_blank" rel="noopener" class="btn-booking">Booking via WhatsApp</a>
+          </div>
+        </article>
+        <article class="room-card">
+          <img src="img/mezzanin.jpg" alt="Mezzanin Panorama Ecopark" loading="lazy">
+          <div class="room-body">
+            <h3>Mezzanin</h3>
+            <div class="meta"><span><i class="fa-solid fa-door-open"></i> 2 unit</span><span><i class="fa-solid fa-user-group"></i> 4–5 orang</span></div>
+            <div class="price-row"><div><span>Weekday</span><b>Rp 850.000</b></div><div><span>Weekend</span><b>Rp 1.000.000</b></div></div>
+            <a href="https://wa.me/6282129447040?text=Halo%20admin%20Panorama%20Ecopark%2C%20saya%20ingin%20tanya/booking%20Mezzanin." target="_blank" rel="noopener" class="btn-booking">Booking via WhatsApp</a>
+          </div>
+        </article>
+        <article class="room-card">
+          <img src="img/rumah-perahu.jpg" alt="Rumah Perahu Panorama Ecopark" loading="lazy">
+          <div class="room-body">
+            <h3>Rumah Perahu</h3>
+            <div class="meta"><span><i class="fa-solid fa-door-open"></i> 3 unit</span><span><i class="fa-solid fa-user-group"></i> 6–8 orang</span></div>
+            <p class="room-note">Standar 4 dewasa + 2 anak</p>
+            <div class="price-row"><div><span>Weekday</span><b>Rp 1.000.000</b></div><div><span>Weekend</span><b>Rp 1.200.000</b></div></div>
+            <a href="https://wa.me/6282129447040?text=Halo%20admin%20Panorama%20Ecopark%2C%20saya%20ingin%20tanya/booking%20Rumah%20Perahu." target="_blank" rel="noopener" class="btn-booking">Booking via WhatsApp</a>
+          </div>
+        </article>
+        <article class="room-card">
+          <img src="img/rumah-kayu.jpg" alt="Rumah Kayu Panorama Ecopark" loading="lazy">
+          <div class="room-body">
+            <h3>Rumah Kayu</h3>
+            <div class="meta"><span><i class="fa-solid fa-door-open"></i> 1 unit</span><span><i class="fa-solid fa-user-group"></i> 10–12 orang</span></div>
+            <div class="price-row"><div><span>Weekday</span><b>Rp 1.500.000</b></div><div><span>Weekend</span><b>Rp 1.750.000</b></div></div>
+            <a href="https://wa.me/6282129447040?text=Halo%20admin%20Panorama%20Ecopark%2C%20saya%20ingin%20tanya/booking%20Rumah%20Kayu." target="_blank" rel="noopener" class="btn-booking">Booking via WhatsApp</a>
+          </div>
+        </article>
+        <article class="room-card">
+          <img src="img/gazebo.jpg" alt="Gazebo di tepi danau Panorama Ecopark" loading="lazy">
+          <div class="room-body">
+            <h3>Gazebo</h3>
+            <div class="meta"><span><i class="fa-solid fa-door-open"></i> 3 unit</span><span><i class="fa-solid fa-user-group"></i> 2 orang</span></div>
+            <div class="price-row ask">Harga: tanyakan ke admin</div>
+            <a href="https://wa.me/6282129447040?text=Halo%20admin%20Panorama%20Ecopark%2C%20saya%20ingin%20tanya/booking%20Gazebo." target="_blank" rel="noopener" class="btn-booking">Tanya Admin</a>
+          </div>
+        </article>
+        <article class="room-card">
+          <img src="img/aula-barak.jpg" alt="Aula Barak Panorama Ecopark" loading="lazy">
+          <div class="room-body">
+            <h3>Aula Barak</h3>
+            <div class="meta"><span><i class="fa-solid fa-door-open"></i> 1 unit</span><span><i class="fa-solid fa-user-group"></i> 20–24 orang</span></div>
+            <p class="room-note">Tanpa sarapan</p>
+            <div class="price-row"><div><span>Weekday</span><b>Rp 1.500.000</b></div><div><span>Weekend</span><b>Rp 1.750.000</b></div></div>
+            <a href="https://wa.me/6282129447040?text=Halo%20admin%20Panorama%20Ecopark%2C%20saya%20ingin%20tanya/booking%20Aula%20Barak." target="_blank" rel="noopener" class="btn-booking">Booking via WhatsApp</a>
+          </div>
+        </article>
+        <article class="room-card">
+          <img src="img/group-house.jpg" alt="Group House Panorama Ecopark" loading="lazy">
+          <div class="room-body">
+            <h3>Group House</h3>
+            <div class="meta"><span><i class="fa-solid fa-door-open"></i> 1 unit</span><span><i class="fa-solid fa-user-group"></i> 28–36 orang</span></div>
+            <p class="room-note">Tanpa sarapan · tambahan tamu Rp 55.000/pax</p>
+            <div class="price-row"><div><span>Weekday</span><b>Rp 2.500.000</b></div><div><span>Weekend</span><b>Rp 3.000.000</b></div></div>
+            <a href="https://wa.me/6282129447040?text=Halo%20admin%20Panorama%20Ecopark%2C%20saya%20ingin%20tanya/booking%20Group%20House." target="_blank" rel="noopener" class="btn-booking">Booking via WhatsApp</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="section-head sub-head" id="tenda">
+        <small>Camping Ground</small>
+        <h2>Tenda Glamping</h2>
+        <p>Pilih area garden view atau lake view. Area camping kami pernah terisi hingga 150 tenda (±600 pax).</p>
+      </div>
+      <div class="room-grid tents">
+        <article class="room-card">
+          <img src="img/tenda-medium-garden.jpg" alt="Tenda Medium Garden View" loading="lazy">
+          <div class="room-body">
+            <h3>Tenda Medium</h3>
+            <div class="meta"><span><i class="fa-solid fa-mountain-sun"></i> Garden View</span><span><i class="fa-solid fa-user-group"></i> 4 pax</span></div>
+            <div class="price-row"><div><span>Weekday</span><b>Rp 500.000</b></div><div><span>Weekend</span><b>Rp 600.000</b></div></div>
+            <a href="https://wa.me/6282129447040?text=Halo%20admin%20Panorama%20Ecopark%2C%20saya%20ingin%20tanya/booking%20Tenda%20Medium%20Garden%20View." target="_blank" rel="noopener" class="btn-booking">Booking via WhatsApp</a>
+          </div>
+        </article>
+        <article class="room-card">
+          <img src="img/tenda-medium-lake.jpg" alt="Tenda Medium Lake View" loading="lazy">
+          <div class="room-body">
+            <h3>Tenda Medium</h3>
+            <div class="meta"><span><i class="fa-solid fa-mountain-sun"></i> Lake View</span><span><i class="fa-solid fa-user-group"></i> 4 pax</span></div>
+            <div class="price-row"><div><span>Weekday</span><b>Rp 550.000</b></div><div><span>Weekend</span><b>Rp 650.000</b></div></div>
+            <a href="https://wa.me/6282129447040?text=Halo%20admin%20Panorama%20Ecopark%2C%20saya%20ingin%20tanya/booking%20Tenda%20Medium%20Lake%20View." target="_blank" rel="noopener" class="btn-booking">Booking via WhatsApp</a>
+          </div>
+        </article>
+        <article class="room-card">
+          <img src="img/tenda-large-garden.jpg" alt="Tenda Large Garden View" loading="lazy">
+          <div class="room-body">
+            <h3>Tenda Large</h3>
+            <div class="meta"><span><i class="fa-solid fa-mountain-sun"></i> Garden View</span><span><i class="fa-solid fa-user-group"></i> 6 pax</span></div>
+            <div class="price-row"><div><span>Weekday</span><b>Rp 700.000</b></div><div><span>Weekend</span><b>Rp 800.000</b></div></div>
+            <a href="https://wa.me/6282129447040?text=Halo%20admin%20Panorama%20Ecopark%2C%20saya%20ingin%20tanya/booking%20Tenda%20Large%20Garden%20View." target="_blank" rel="noopener" class="btn-booking">Booking via WhatsApp</a>
+          </div>
+        </article>
+        <article class="room-card">
+          <img src="img/tenda-large-lake.jpg" alt="Tenda Large Lake View" loading="lazy">
+          <div class="room-body">
+            <h3>Tenda Large</h3>
+            <div class="meta"><span><i class="fa-solid fa-mountain-sun"></i> Lake View</span><span><i class="fa-solid fa-user-group"></i> 6 pax</span></div>
+            <div class="price-row"><div><span>Weekday</span><b>Rp 750.000</b></div><div><span>Weekend</span><b>Rp 850.000</b></div></div>
+            <a href="https://wa.me/6282129447040?text=Halo%20admin%20Panorama%20Ecopark%2C%20saya%20ingin%20tanya/booking%20Tenda%20Large%20Lake%20View." target="_blank" rel="noopener" class="btn-booking">Booking via WhatsApp</a>
+          </div>
+        </article>
+      </div>
+      <p class="price-note">*Harga dapat berubah sewaktu-waktu.</p>
+    </div>
+  </section>
+
+  <!-- Fasilitas -->
+  <section id="fasilitas">
+    <span class="ring r-fac" aria-hidden="true"></span>
+    <svg class="deco d-fac-fire" aria-hidden="true"><use href="#i-fire"/></svg>
+    <svg class="deco d-fac-camera" aria-hidden="true"><use href="#i-camera"/></svg>
+    <svg class="deco d-fac-plane hide-sm" aria-hidden="true"><use href="#i-plane"/></svg>
+    <svg class="deco d-fac-compass hide-sm" aria-hidden="true"><use href="#i-compass"/></svg>
+    <div class="container">
+      <div class="section-head">
+        <small>Yang Kamu Dapat</small>
+        <h2>Fasilitas</h2>
+      </div>
+      <div class="fac-grid">
+        <div class="fac"><i class="fa-solid fa-utensils"></i><h4>Sarapan</h4><p>Termasuk di tipe villa, kecuali Aula Barak &amp; Group House</p></div>
+        <div class="fac"><i class="fa-solid fa-bed"></i><h4>Extra Bed</h4><p>1–2 pax di setiap tipe villa</p></div>
+        <div class="fac"><i class="fa-solid fa-water"></i><h4>View Danau &amp; Garden</h4><p>Tenda glamping lake view atau garden view</p></div>
+        <div class="fac"><i class="fa-solid fa-campground"></i><h4>Camping Ground</h4><p>Muat hingga 150 tenda (±600 pax)</p></div>
+      </div>
+      <div class="fac-photos">
+        <figure><img src="img/fac-dermaga.jpg" alt="Dermaga beratap di tepi danau" loading="lazy"><figcaption>Dermaga tepi danau</figcaption></figure>
+        <figure><img src="img/fac-aula.jpg" alt="Selasar aula menghadap danau dan perahu" loading="lazy"><figcaption>Aula dan selasar danau</figcaption></figure>
+        <figure><img src="img/fac-bermain.jpg" alt="Area bermain outbound anak" loading="lazy"><figcaption>Area bermain outbound</figcaption></figure>
+      </div>
+      <div class="cta-card">
+        <div>
+          <h3>Fasilitas lengkap tiap tipe ada di katalog WhatsApp</h3>
+          <p>Lihat katalog atau tanya langsung ke admin, pukul 08.00–21.00.</p>
+        </div>
+        <a href="https://wa.me/p/6613522212108305/6282129447040" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Buka Katalog</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeri -->
+  <section class="gallery" id="galeri" style="padding-top:0">
+    <svg class="deco flightpath fp-gallery hide-sm" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 40 C140 190 300 -10 460 110 S580 150 600 120" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="8 10" stroke-linecap="round"/>
+    </svg>
+    <svg class="deco d-gal-camera" aria-hidden="true"><use href="#i-camera"/></svg>
+    <svg class="deco d-gal-mountain" aria-hidden="true"><use href="#i-mountain"/></svg>
+    <svg class="deco d-gal-tree hide-sm" aria-hidden="true"><use href="#i-tree"/></svg>
+    <svg class="deco d-gal-fire hide-sm" aria-hidden="true"><use href="#i-fire"/></svg>
+    <div class="container">
+      <div class="section-head">
+        <small>Suasana</small>
+        <h2>Galeri</h2>
+      </div>
+      <div class="gallery-grid">
+        <img src="img/gal-01.jpg" alt="Kamar kubah dengan pintu kaca menghadap danau" loading="lazy">
+        <img src="img/gal-02.jpg" alt="Lorong paving menuju danau di antara dua villa" loading="lazy">
+        <img src="img/gal-03.jpg" alt="Dek kayu tepi danau dan kabin kubah" loading="lazy">
+        <img src="img/gal-04.jpg" alt="Interior Group House dengan kasur lantai" loading="lazy">
+        <img src="img/gal-05.jpg" alt="Interior Rumah Kayu dengan tiga kasur" loading="lazy">
+        <img src="img/gal-06.jpg" alt="Aula atap merah di tepi danau dilihat dari atas" loading="lazy">
+        <img src="img/gal-07.jpg" alt="Deretan pohon cemara di tepi danau" loading="lazy">
+        <img src="img/gal-08.jpg" alt="Interior kamar kayu dengan tirai dan sofa" loading="lazy">
+        <img src="img/gal-09.jpg" alt="Jembatan gantung dan seluncuran di area bermain" loading="lazy">
+        <img src="img/gal-10.jpg" alt="Balkon beratap dengan pemandangan taman" loading="lazy">
+        <img src="img/gal-11.jpg" alt="Taman dan area camping dilihat dari atas" loading="lazy">
+        <img src="img/gal-12.jpg" alt="Wahana bermain warna-warni di area outbound" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="kontak">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#home" class="logo">
+            <i class="fa-solid fa-house-chimney-window"></i>
+            <span>PANORAMA<br><b>ECOPARK</b></span>
+          </a>
+          <div class="socials">
+            <a href="https://tiktok.com/@panorama.ecopark" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://wa.me/6282129447040" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="mailto:panoramaecoparkpangalengan@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+        <div>
+          <h3>Sekilas Kami</h3>
+          <p>Kami adalah PT Panorama Haruman Sentosa, perusahaan di bidang usaha penginapan, glamping, outbond, dan berbagai kegiatan keluarga di alam terbuka.</p>
+        </div>
+        <div>
+          <h3>Kontak &amp; Lokasi</h3>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-location-dot"></i><a href="https://www.google.com/maps/search/?api=1&query=RH43%2BGM+Pulosari+Pangalengan" target="_blank" rel="noopener">RH43+GM Panorama Ecopark (Camping ground), Pulosari, Kec. Pangalengan, Kab. Bandung, Jawa Barat</a></li>
+            <li><i class="fa-brands fa-whatsapp"></i><a href="https://wa.me/6282129447040" target="_blank" rel="noopener">0821-2944-7040 (Admin 1)</a></li>
+            <li><i class="fa-brands fa-whatsapp"></i><a href="https://wa.me/6281222613322" target="_blank" rel="noopener">0812-2261-3322 (Admin 2)</a></li>
+            <li><i class="fa-solid fa-envelope"></i><a href="mailto:panoramaecoparkpangalengan@gmail.com">panoramaecoparkpangalengan@gmail.com</a></li>
+            <li><i class="fa-regular fa-clock"></i><span>Buka 08.00 - 21.00</span></li>
+          </ul>
+        </div>
+        <div class="map-box">
+          <iframe src="https://www.google.com/maps?q=RH43%2BGM+Pulosari+Pangalengan&output=embed" loading="lazy" title="Lokasi Panorama Ecopark"></iframe>
+        </div>
+      </div>
+      <div class="copyright">
+        Copyright © 2026 PT Panorama Haruman Sentosa. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tombol melayang -->
+  <div class="float-stack">
+    <a href="https://wa.me/6282129447040" target="_blank" rel="noopener" class="float-wa" aria-label="WhatsApp Admin 1"><i class="fa-brands fa-whatsapp"></i><em>1</em></a>
+    <a href="https://wa.me/6281222613322" target="_blank" rel="noopener" class="float-wa float-wa2" aria-label="WhatsApp Admin 2"><i class="fa-brands fa-whatsapp"></i><em>2</em></a>
+    <a href="https://tiktok.com/@panorama.ecopark" target="_blank" rel="noopener" class="float-tt" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+  </div>
+  <a href="#home" class="to-top" aria-label="Kembali ke atas"><i class="fa-solid fa-chevron-up"></i></a>
+
+  <script>
+    // Menu mobile: buka/tutup, dan otomatis menutup setelah link diklik
+    (function () {
+      var btn = document.querySelector('.menu-toggle');
+      var nav = document.querySelector('.main-nav');
+      function setOpen(open) {
+        nav.classList.toggle('open', open);
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+      btn.addEventListener('click', function () { setOpen(!nav.classList.contains('open')); });
+      nav.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () { setOpen(false); });
+      });
+    })();
+  </script>
+
+</body>
+</html>
